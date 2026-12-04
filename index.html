@@ -1,19 +1,29 @@
+
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <meta charset="UTF-8">
-    <title>Mi primer programa JavaScript</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Shooter</title>
+    <link rel="stylesheet" href="juego 2/estilos.css">
+    <script src="juego 2/script.js" defer></script>
 </head>
-
 <body>
 
-    <h1>Programación Aplicada a la Multimedia</h1>
+    <div class="contenedor">
+        <h1>Space Shooter</h1>
 
-    <p>Mi primer programa con JavaScript.</p>
+        <div class="informacion">
+            <p>Puntos: <span id="puntos">0</span></p>
+            <p>Vidas: <span id="vidas">3</span></p>
+        </div>
 
-    <script src="PAM/do while/dowhile.js"></script>
+        <canvas id="miCanvas" width="800" height="500"></canvas>
+
+        <p class="instrucciones">
+            WASD o flechas: moverse | Clic: disparar | R: reiniciar
+        </p>
+    </div>
 
 </body>
-
 </html>
